@@ -9,3 +9,8 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+# Base de datos local con contraseñas (no subir)
+*.db
+*.sqlite
+*.sqlite3
